@@ -11,4 +11,4 @@ plugins {
 }
 
 rootProject.name = "demolib"
-include("lib")
+include("math")
